@@ -1,0 +1,1006 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vanguard Cyber &amp; AI — Executive Advisory &amp; Engineering</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed": "#151f00",
+            "outline-variant": "#c5c6cf",
+            "error": "#ba1a1a",
+            "surface-bright": "#f9f9ff",
+            "primary-fixed": "#d7e2ff",
+            "surface-variant": "#d8e2fe",
+            "tertiary-fixed": "#c5f25e",
+            "secondary": "#284dd7",
+            "inverse-surface": "#263045",
+            "tertiary-container": "#1f2d00",
+            "inverse-primary": "#b2c7f3",
+            "on-tertiary-container": "#759c00",
+            "surface-container-high": "#e0e8ff",
+            "surface-dim": "#cfdaf5",
+            "on-primary-fixed-variant": "#33476c",
+            "on-secondary-fixed-variant": "#0034bf",
+            "on-surface": "#101b2f",
+            "primary-container": "#12284c",
+            "secondary-container": "#4768f1",
+            "on-error": "#ffffff",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#44474e",
+            "on-secondary-container": "#fffbff",
+            "on-tertiary": "#ffffff",
+            "tertiary": "#0e1700",
+            "primary": "#001332",
+            "on-error-container": "#93000a",
+            "on-primary": "#ffffff",
+            "outline": "#75777f",
+            "surface-container": "#e8edff",
+            "primary-fixed-dim": "#b2c7f3",
+            "secondary-fixed-dim": "#b9c3ff",
+            "surface-container-highest": "#d8e2fe",
+            "surface-container-lowest": "#ffffff",
+            "background": "#f9f9ff",
+            "on-background": "#101b2f",
+            "secondary-fixed": "#dde1ff",
+            "on-primary-container": "#7c90ba",
+            "surface-container-low": "#f1f3ff",
+            "on-tertiary-fixed-variant": "#394d00",
+            "on-primary-fixed": "#021b3e",
+            "on-secondary-fixed": "#001356",
+            "tertiary-fixed-dim": "#aad544",
+            "on-secondary": "#ffffff",
+            "surface-tint": "#4b5e85",
+            "inverse-on-surface": "#edf0ff",
+            "surface": "#f9f9ff",
+            "v-cream": "#F6F3EC",
+            "v-ink": "#0F1A2E",
+            "v-slate": "#6B7585",
+            "v-navy": "#12284C",
+            "v-royal": "#2B4FD9",
+            "v-softblue": "#E3EAF8",
+            "v-lime": "#C8F560",
+            "v-hairline": "#E4E0D6"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-lg": "1.5rem",
+            "gutter-lg": "2rem",
+            "margin-lg": "4rem",
+            "gutter": "1.5rem",
+            "space-xs": "0.25rem",
+            "margin": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem"
+          },
+          "fontFamily": {
+            "display-hero": ["Newsreader", "serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "headline-lg-mobile": ["Newsreader", "serif"],
+            "label-mono-xs": ["JetBrains Mono", "monospace"],
+            "headline-sm": ["Newsreader", "serif"],
+            "headline-md": ["Newsreader", "serif"],
+            "headline-lg": ["Newsreader", "serif"],
+            "display-hero-mobile": ["Newsreader", "serif"],
+            "label-mono-sm": ["JetBrains Mono", "monospace"],
+            "body-md": ["Inter", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "serif-italic": ["Instrument Serif", "Newsreader", "serif"]
+          },
+          "fontSize": {
+            "display-hero": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "400" }],
+            "body-sm": ["14px", { "lineHeight": "20px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-mono-xs": ["10px", { "lineHeight": "14px", "letterSpacing": "0.1em", "fontWeight": "600" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "400" }],
+            "display-hero-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.01em", "fontWeight": "400" }],
+            "label-mono-sm": ["11px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "body-md": ["16px", { "lineHeight": "24px", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "letterSpacing": "-0.005em", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      background-color: #F6F3EC;
+      color: #0F1A2E;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    .font-serif-accent {
+      font-family: 'Instrument Serif', 'Newsreader', Georgia, serif;
+      font-style: italic;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body class="bg-[#F6F3EC] text-[#0F1A2E] antialiased min-h-screen flex flex-col justify-between selection:bg-[#E3EAF8] selection:text-[#0F1A2E]">
+<!-- TOP NAVIGATION BAR -->
+<header class="sticky top-0 z-50 bg-[#F6F3EC] border-b border-[#E4E0D6]">
+<div class="flex justify-between items-center w-full px-6 md:px-12 max-w-7xl mx-auto h-20">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3 group" href="#">
+<span class="w-8 h-8 rounded-[6px] border border-[#0F1A2E] bg-white flex items-center justify-center p-1.5 shadow-none transition-transform duration-200 group-hover:scale-[1.02]">
+<svg class="w-full h-full stroke-[#0F1A2E]" fill="none" stroke-linecap="square" stroke-width="2" viewbox="0 0 24 24">
+<rect height="7" width="7" x="3" y="3"></rect>
+<rect height="7" width="7" x="14" y="3"></rect>
+<rect height="7" width="7" x="3" y="14"></rect>
+<path d="M14 17.5h7M17.5 14v7"></path>
+</svg>
+</span>
+<span class="font-bold text-lg tracking-tight text-[#0F1A2E]">Vanguard Cyber &amp; AI</span>
+</a>
+<!-- Desktop Nav Links -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium text-[#0F1A2E] hover:text-[#2B4FD9] transition-colors duration-150" href="#services">Services</a>
+<a class="text-sm font-medium text-[#0F1A2E] hover:text-[#2B4FD9] transition-colors duration-150" href="#how-it-works">How it works</a>
+<a class="text-sm font-medium text-[#0F1A2E] hover:text-[#2B4FD9] transition-colors duration-150" href="#company">Company</a>
+<a class="text-sm font-medium text-[#0F1A2E] hover:text-[#2B4FD9] transition-colors duration-150" href="#resources">Resources</a>
+<a class="text-sm font-medium text-[#0F1A2E] hover:text-[#2B4FD9] transition-colors duration-150" href="#contact">Contact</a>
+</nav>
+<!-- Right Action CTA -->
+<div class="flex items-center gap-3">
+<a class="bg-[#2B4FD9] hover:bg-[#203fb8] text-white text-sm font-medium px-5 py-2.5 rounded-[8px] transition-all duration-150 shadow-none inline-flex items-center justify-center" href="#consultation">
+          Book a Consultation
+        </a>
+</div>
+</div>
+</header>
+<main class="flex-grow">
+<!-- HERO SECTION -->
+<section class="pt-16 pb-12 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="max-w-[1200px] mx-auto text-left">
+<!-- Eyebrow Tag -->
+<div class="inline-flex items-center gap-2 mb-6">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#0F1A2E] bg-[#E3EAF8] px-3 py-1 rounded-[4px] border border-[#E4E0D6]">
+            ADVISORY &amp; ENGINEERING // CYBERSECURITY + AI
+          </span>
+</div>
+<!-- Main Headline -->
+<h1 class="text-4xl sm:text-5xl md:text-[64px] font-bold text-[#0F1A2E] tracking-tight leading-[1.08] mb-6 max-w-4xl">
+          We build AI, and we keep it <span class="font-serif-accent font-normal text-[#2B4FD9]">secure</span>.
+        </h1>
+<!-- Supporting Paragraph -->
+<p class="font-['Inter'] text-lg md:text-[18px] text-[#6B7585] leading-relaxed max-w-2xl mb-8">
+          Engineering-grade zero-trust infrastructure, red team verification, and enterprise LLM deployment built for high-consequence business environments.
+        </p>
+<!-- Dual CTA Buttons -->
+<div class="flex flex-wrap items-center gap-4 mb-4">
+<a class="bg-[#2B4FD9] hover:bg-[#203fb8] text-white font-medium text-sm px-6 py-3.5 rounded-[8px] transition-colors duration-150" href="#services">
+            Explore Services
+          </a>
+<a class="bg-white hover:bg-[#E3EAF8] text-[#0F1A2E] border border-[#E4E0D6] font-medium text-sm px-6 py-3.5 rounded-[8px] transition-colors duration-150" href="#consultation">
+            Talk to Us
+          </a>
+</div>
+<!-- Assurance note -->
+<div class="flex items-center gap-2 text-xs font-['JetBrains_Mono'] text-[#6B7585]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2B4FD9]"></span>
+<span>Free 30-minute consultation. No commitment.</span>
+</div>
+</div>
+<!-- HERO VISUAL: Realistic Product-Style Dashboard Card -->
+<div class="max-w-[1100px] mx-auto mt-12 bg-white rounded-[14px] border border-[#E4E0D6] p-6 shadow-sm">
+<!-- Dashboard Top Header Bar -->
+<div class="flex flex-wrap items-center justify-between pb-5 border-b border-[#E4E0D6] gap-4">
+<div class="flex items-center gap-3">
+<span class="w-2.5 h-2.5 rounded-full bg-[#12284C]"></span>
+<span class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] tracking-wide">
+              Vanguard Security Monitor // Prod-Cluster-East
+            </span>
+</div>
+<div class="flex items-center gap-3">
+<span class="inline-flex items-center gap-1.5 bg-[#C8F560] text-[#12284C] font-['JetBrains_Mono'] text-[11px] font-semibold px-2.5 py-1 rounded-[4px]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#12284C]"></span>
+              Audit Active
+            </span>
+<span class="font-['JetBrains_Mono'] text-xs text-[#6B7585] border border-[#E4E0D6] px-2 py-1 rounded bg-white">
+              Filter: All Vectors (4)
+            </span>
+</div>
+</div>
+<!-- Dashboard Body: 3 Columns Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-6 pt-5">
+<!-- Col 1: Left Mini Sidebar (2 cols) -->
+<div class="lg:col-span-3 border-r-0 lg:border-r border-[#E4E0D6] pr-0 lg:pr-4 space-y-1 text-xs font-medium">
+<div class="bg-[#E3EAF8] text-[#0F1A2E] font-semibold px-3 py-2 rounded-[6px] flex items-center justify-between">
+<span>Executive Summary</span>
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="text-[#6B7585] hover:text-[#0F1A2E] px-3 py-2 rounded-[6px] flex items-center justify-between transition-colors">
+<span>Vulnerabilities</span>
+<span class="font-['JetBrains_Mono'] text-[11px] bg-[#F6F3EC] px-1.5 py-0.5 rounded text-[#0F1A2E]">14</span>
+</div>
+<div class="text-[#6B7585] hover:text-[#0F1A2E] px-3 py-2 rounded-[6px] flex items-center justify-between transition-colors">
+<span>AI Agent Telemetry</span>
+<span class="w-2 h-2 rounded-full bg-[#2B4FD9]"></span>
+</div>
+<div class="text-[#6B7585] hover:text-[#0F1A2E] px-3 py-2 rounded-[6px] flex items-center justify-between transition-colors">
+<span>Compliance Map</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-[#6B7585]">NIST-AI</span>
+</div>
+<div class="text-[#6B7585] hover:text-[#0F1A2E] px-3 py-2 rounded-[6px] flex items-center justify-between transition-colors">
+<span>Audit Logs</span>
+<span class="font-['JetBrains_Mono'] text-[10px] text-[#6B7585]">Live</span>
+</div>
+</div>
+<!-- Col 2: Center Assessment Findings (6 cols) -->
+<div class="lg:col-span-6 space-y-3">
+<div class="flex items-center justify-between text-xs pb-1">
+<span class="font-['JetBrains_Mono'] uppercase tracking-wider text-[#6B7585] font-semibold">Security Assessment Report</span>
+<span class="text-[#6B7585] text-xs">Updated 4m ago</span>
+</div>
+<!-- Finding 1 -->
+<div class="border border-[#E4E0D6] rounded-[8px] p-3.5 bg-white hover:border-[#2B4FD9] transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-medium text-xs text-[#0F1A2E]">OAuth 2.0 PKCE Downgrade Vector in Auth Proxy</span>
+<span class="bg-[#FEE2E2] text-[#991B1B] text-[10px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">CRITICAL</span>
+</div>
+<div class="flex items-center gap-3 text-[11px] font-['JetBrains_Mono'] text-[#6B7585]">
+<span>CVSS 9.2</span>
+<span>•</span>
+<span class="text-[#0F1A2E]">Remediation ready (Patch v2.4.1)</span>
+</div>
+</div>
+<!-- Finding 2 -->
+<div class="border border-[#E4E0D6] rounded-[8px] p-3.5 bg-white hover:border-[#2B4FD9] transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-medium text-xs text-[#0F1A2E]">Model Inversion Vulnerability on Vector Store API</span>
+<span class="bg-[#FEF3C7] text-[#92400E] text-[10px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">HIGH</span>
+</div>
+<div class="flex items-center gap-3 text-[11px] font-['JetBrains_Mono'] text-[#6B7585]">
+<span>CVSS 8.1</span>
+<span>•</span>
+<span class="text-[#0F1A2E]">Guardrail patched (k-NN limit)</span>
+</div>
+</div>
+<!-- Finding 3 -->
+<div class="border border-[#E4E0D6] rounded-[8px] p-3.5 bg-white hover:border-[#2B4FD9] transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-medium text-xs text-[#0F1A2E]">Unrestricted Outbound RPC in Tool Calling Agent</span>
+<span class="bg-[#FEF3C7] text-[#92400E] text-[10px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">HIGH</span>
+</div>
+<div class="flex items-center gap-3 text-[11px] font-['JetBrains_Mono'] text-[#6B7585]">
+<span>CVSS 7.8</span>
+<span>•</span>
+<span class="text-[#0F1A2E]">Egress rule generated</span>
+</div>
+</div>
+<!-- Finding 4 -->
+<div class="border border-[#E4E0D6] rounded-[8px] p-3.5 bg-white hover:border-[#2B4FD9] transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-medium text-xs text-[#0F1A2E]">Permissive IAM Boundary on S3 Embedding Cache</span>
+<span class="bg-[#E3EAF8] text-[#1E3A8A] text-[10px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">MEDIUM</span>
+</div>
+<div class="flex items-center gap-3 text-[11px] font-['JetBrains_Mono'] text-[#6B7585]">
+<span>CVSS 5.4</span>
+<span>•</span>
+<span class="text-[#0F1A2E]">IAM role scoped</span>
+</div>
+</div>
+</div>
+<!-- Col 3: Right Risk Metric & Telemetry Sandbox (3 cols) -->
+<div class="lg:col-span-3 space-y-4">
+<!-- Risk Gauge Panel -->
+<div class="border border-[#E4E0D6] rounded-[10px] p-4 bg-[#F6F3EC]">
+<div class="text-[11px] font-['JetBrains_Mono'] text-[#6B7585] uppercase tracking-wide mb-2 font-medium">Cluster Exposure Index</div>
+<div class="flex items-center justify-center py-2">
+<div class="relative w-28 h-28 flex items-center justify-center">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle cx="50" cy="50" fill="none" r="40" stroke="#E4E0D6" stroke-width="8"></circle>
+<!-- Post-remediation progress stroke -->
+<circle cx="50" cy="50" fill="none" r="40" stroke="#2B4FD9" stroke-dasharray="251.2" stroke-dashoffset="195" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+<span class="font-['JetBrains_Mono'] font-bold text-lg text-[#0F1A2E]">18<span class="text-xs text-[#6B7585]">/100</span></span>
+<span class="text-[10px] font-['JetBrains_Mono'] font-medium text-[#2B4FD9] uppercase tracking-wider">Safe</span>
+</div>
+</div>
+</div>
+<div class="text-[11px] font-['JetBrains_Mono'] text-center text-[#6B7585] pt-1 border-t border-[#E4E0D6]">
+                Score lowered from <span class="text-[#991B1B] font-semibold">88</span> after advisory patches.
+              </div>
+</div>
+<!-- Agent Sandbox Log -->
+<div class="border border-[#E4E0D6] rounded-[10px] p-3 bg-white">
+<div class="flex items-center justify-between text-[10px] font-['JetBrains_Mono'] text-[#6B7585] mb-1.5">
+<span>AGENT INSPECT</span>
+<span class="text-[#0F1A2E] font-semibold">ID: 8942</span>
+</div>
+<p class="font-['JetBrains_Mono'] text-[10.5px] text-[#0F1A2E] leading-relaxed bg-[#F6F3EC] p-2 rounded border border-[#E4E0D6]">
+                &gt; Guardrail: <span class="text-[#2B4FD9] font-bold">ACTIVE</span><br/>
+                &gt; Injection Check: 0.04ms <span class="text-[#151f00] bg-[#C8F560] px-1 rounded text-[9px] font-semibold">PASSED</span><br/>
+                &gt; Deterministic state verified
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TRUST STRIP -->
+<section class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="border-y border-[#E4E0D6] py-6 my-10 grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-[#E3EAF8] text-[#2B4FD9] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-medium text-[#0F1A2E]">Reports in plain language</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-[#E3EAF8] text-[#2B4FD9] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-medium text-[#0F1A2E]">OWASP and NIST based</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-[#E3EAF8] text-[#2B4FD9] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-medium text-[#0F1A2E]">Fixed scope, fixed price</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="w-6 h-6 rounded-full bg-[#E3EAF8] text-[#2B4FD9] flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-sm" data-icon="check">check</span>
+</span>
+<span class="text-sm font-medium text-[#0F1A2E]">Support after delivery</span>
+</div>
+</div>
+</section>
+<!-- OUR SERVICES, IN TWO GROUPS -->
+<section class="py-16 px-6 md:px-12 max-w-7xl mx-auto" id="services">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+<div>
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#6B7585] uppercase">
+            CAPABILITIES &amp; DOMAINS
+          </span>
+<h2 class="text-3xl md:text-4xl font-bold text-[#0F1A2E] tracking-tight mt-2">
+            Our services, in <span class="font-serif-accent font-normal text-[#2B4FD9]">two unified disciplines</span>.
+          </h2>
+</div>
+<!-- Discipline Switcher Tabs -->
+<div class="inline-flex p-1 bg-white rounded-[10px] border border-[#E4E0D6] shrink-0 self-start md:self-auto">
+<button class="bg-[#F6F3EC] text-[#0F1A2E] border border-[#E4E0D6] rounded-[8px] px-6 py-2 text-sm font-medium transition-all">
+            Security Advisory
+          </button>
+<button class="text-[#6B7585] hover:text-[#0F1A2E] px-6 py-2 text-sm font-medium transition-all">
+            AI Solutions
+          </button>
+</div>
+</div>
+<!-- 6 Clean White Cards 3x2 Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Service Card 1 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">SECURITY</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">01</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Web App &amp; API Penetration Testing</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              Full manual and automated coverage of business logic flaws, auth bypasses, and microservice RPCs.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>View scoping framework</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">SECURITY</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">02</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Cloud Security Assessment</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              AWS, Azure, and Kubernetes posture hardening, IAM least-privilege analysis, and secrets management.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>View cloud audit specs</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">SECURITY</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">03</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Covert Red Team Operations</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              Scenario-based adversary emulation testing SOC detection fidelity and incident response times.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>Adversary emulation rules</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">AI &amp; SECURITY</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">04</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Adversarial AI &amp; Prompt Security</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              Model extraction defense, indirect prompt injection auditing, and jailbreak simulation.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>LLM testing harness</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">SECURITY</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">05</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Zero-Trust Network Architecture</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              Microsegmentation, mutual TLS validation, and ephemeral cryptographic identity deployment.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>Zero-trust blueprint</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 hover:border-[#2B4FD9] transition-all duration-200 flex flex-col justify-between group">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-[11px] font-semibold text-[#6B7585] bg-[#E3EAF8] px-2.5 py-0.5 rounded">COMPLIANCE</span>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585]">06</span>
+</div>
+<h3 class="text-lg font-bold text-[#0F1A2E] mb-2 group-hover:text-[#2B4FD9] transition-colors">Continuous Compliance &amp; SOC 2</h3>
+<p class="text-sm text-[#6B7585] leading-relaxed mb-6">
+              Audit-ready evidence collection mapped directly to NIST AI RMF, ISO 27001, and SOC 2 Type II.
+            </p>
+</div>
+<div class="pt-4 border-t border-[#E4E0D6] flex items-center justify-between text-xs font-medium text-[#0F1A2E]">
+<span>SOC 2 preparation map</span>
+<span class="material-symbols-outlined text-base text-[#2B4FD9] group-hover:translate-x-1 transition-transform" data-icon="arrow_forward">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Secondary Tag Strip highlighting AI Solutions equivalents -->
+<div class="mt-8 p-4 bg-white rounded-[10px] border border-[#E4E0D6] flex flex-wrap items-center justify-between gap-4">
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585] uppercase tracking-wider font-semibold">Also engineering specialized AI assets:</span>
+<div class="flex flex-wrap items-center gap-2 text-xs font-medium text-[#0F1A2E]">
+<span class="bg-[#F6F3EC] px-3 py-1 rounded-[6px] border border-[#E4E0D6]">AI Agent Development</span>
+<span class="bg-[#F6F3EC] px-3 py-1 rounded-[6px] border border-[#E4E0D6]">Enterprise RAG Pipeline</span>
+<span class="bg-[#F6F3EC] px-3 py-1 rounded-[6px] border border-[#E4E0D6]">Voice AI Engine</span>
+<span class="bg-[#F6F3EC] px-3 py-1 rounded-[6px] border border-[#E4E0D6]">Fine-Tuning Sandbox</span>
+<span class="bg-[#F6F3EC] px-3 py-1 rounded-[6px] border border-[#E4E0D6]">Private LLM Infrastructure</span>
+</div>
+</div>
+</section>
+<!-- HOW WE WORK, IN FOUR STEPS -->
+<section class="py-16 px-6 md:px-12 max-w-7xl mx-auto" id="how-it-works">
+<div class="mb-12">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#6B7585] uppercase">
+          ENGAGEMENT FRAMEWORK
+        </span>
+<h2 class="text-3xl md:text-4xl font-bold text-[#0F1A2E] tracking-tight mt-2">
+          How we work, in <span class="font-serif-accent font-normal text-[#2B4FD9]">four clear phases</span>.
+        </h2>
+</div>
+<!-- Two-column split layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Left Column: Numbered steps with Step 02 highlighted -->
+<div class="lg:col-span-5 space-y-4">
+<!-- Step 01 (Inactive) -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-4 flex items-start gap-4 opacity-70">
+<span class="font-['JetBrains_Mono'] font-bold text-sm text-[#6B7585] mt-0.5">01</span>
+<div>
+<h4 class="font-semibold text-sm text-[#0F1A2E]">Discovery &amp; Threat Scoping</h4>
+<p class="text-xs text-[#6B7585] mt-1">Full asset inventory, threat modeling, and regulatory alignment in Week 1.</p>
+</div>
+</div>
+<!-- Step 02 (Active Dedicated Card) -->
+<div class="bg-white border-2 border-[#2B4FD9] rounded-[12px] p-5 shadow-xs">
+<div class="flex items-center justify-between mb-2">
+<span class="font-['JetBrains_Mono'] font-bold text-sm text-[#2B4FD9]">02 // ACTIVE PHASE</span>
+<span class="font-['JetBrains_Mono'] text-xs bg-[#E3EAF8] text-[#2B4FD9] px-2 py-0.5 rounded font-semibold">Weeks 2–4</span>
+</div>
+<h4 class="font-bold text-base text-[#0F1A2E] mb-2">Assess or Build</h4>
+<p class="text-xs text-[#6B7585] leading-relaxed mb-4">
+              Deep-dive manual penetration testing against critical endpoints, or turnkey deployment of hardened private AI agents.
+            </p>
+<div class="space-y-2 text-xs font-medium text-[#0F1A2E] border-t border-[#E4E0D6] pt-3">
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2B4FD9]"></span>
+<span>Zero disruption to production pipelines</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2B4FD9]"></span>
+<span>Continuous Slack/Teams synchronization with engineering</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2B4FD9]"></span>
+<span>Interim vulnerability disclosures for critical vectors</span>
+</div>
+</div>
+</div>
+<!-- Step 03 (Inactive) -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-4 flex items-start gap-4 opacity-70">
+<span class="font-['JetBrains_Mono'] font-bold text-sm text-[#6B7585] mt-0.5">03</span>
+<div>
+<h4 class="font-semibold text-sm text-[#0F1A2E]">Deliver &amp; Executive Debrief</h4>
+<p class="text-xs text-[#6B7585] mt-1">Board-ready reports, reproducible reproduction scripts, and architecture handoff.</p>
+</div>
+</div>
+<!-- Step 04 (Inactive) -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-4 flex items-start gap-4 opacity-70">
+<span class="font-['JetBrains_Mono'] font-bold text-sm text-[#6B7585] mt-0.5">04</span>
+<div>
+<h4 class="font-semibold text-sm text-[#0F1A2E]">Ongoing Verification &amp; Support</h4>
+<p class="text-xs text-[#6B7585] mt-1">Free 90-day remediation re-testing and on-call advisory retainer.</p>
+</div>
+</div>
+</div>
+<!-- Right Column: Interactive Step Deliverable Artifact Card -->
+<div class="lg:col-span-7 bg-white rounded-[14px] border border-[#E4E0D6] p-6 md:p-8 shadow-xs">
+<div class="flex items-center justify-between pb-4 mb-6 border-b border-[#E4E0D6]">
+<div>
+<span class="font-['JetBrains_Mono'] text-xs text-[#6B7585] uppercase">Phase 02 Deliverable Mockup</span>
+<h3 class="font-bold text-lg text-[#0F1A2E]">Live Technical Architecture Matrix</h3>
+</div>
+<span class="font-['JetBrains_Mono'] text-xs font-semibold text-[#12284C] bg-[#C8F560] px-2.5 py-1 rounded">
+              RFC-Signed Attestation
+            </span>
+</div>
+<!-- Architecture Map / Timeline Representation -->
+<div class="space-y-4">
+<div class="border border-[#E4E0D6] rounded-[8px] p-4 bg-[#F6F3EC]">
+<div class="flex items-center justify-between text-xs font-['JetBrains_Mono'] text-[#6B7585] mb-2">
+<span>COMPONENT INTEGRATION MAP</span>
+<span>NODE STATUS: HEALTHY</span>
+</div>
+<div class="grid grid-cols-3 gap-2 text-center text-xs font-medium">
+<div class="bg-white p-2.5 rounded border border-[#E4E0D6]">
+<span class="block text-[10px] font-['JetBrains_Mono'] text-[#6B7585]">INGRESS GATEWAY</span>
+<span class="font-bold text-[#0F1A2E] text-xs">mTLS + PKCE</span>
+</div>
+<div class="bg-white p-2.5 rounded border border-[#2B4FD9] text-[#2B4FD9]">
+<span class="block text-[10px] font-['JetBrains_Mono'] text-[#2B4FD9]">AI GUARD LAYER</span>
+<span class="font-bold text-xs">NeMo Guardrails</span>
+</div>
+<div class="bg-white p-2.5 rounded border border-[#E4E0D6]">
+<span class="block text-[10px] font-['JetBrains_Mono'] text-[#6B7585]">DATA VECTOR</span>
+<span class="font-bold text-[#0F1A2E] text-xs">Isolated VPC</span>
+</div>
+</div>
+</div>
+<!-- Milestone Tracker Rows -->
+<div class="space-y-2">
+<div class="flex items-center justify-between text-xs p-2.5 bg-white border border-[#E4E0D6] rounded-[6px]">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#12284C]"></span>
+<span class="font-medium text-[#0F1A2E]">Attack Surface Reconnaissance Complete</span>
+</div>
+<span class="font-['JetBrains_Mono'] text-[11px] text-[#6B7585]">Day 4</span>
+</div>
+<div class="flex items-center justify-between text-xs p-2.5 bg-white border border-[#E4E0D6] rounded-[6px]">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#2B4FD9]"></span>
+<span class="font-medium text-[#0F1A2E]">Adversarial Prompt Injection &amp; Model Fuzzing</span>
+</div>
+<span class="font-['JetBrains_Mono'] text-[11px] text-[#2B4FD9] font-semibold">In Progress</span>
+</div>
+<div class="flex items-center justify-between text-xs p-2.5 bg-white border border-[#E4E0D6] rounded-[6px]">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-[#E4E0D6]"></span>
+<span class="font-medium text-[#6B7585]">Final Executive Briefing &amp; Board Slidedeck</span>
+</div>
+<span class="font-['JetBrains_Mono'] text-[11px] text-[#6B7585]">Day 14</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- TWO FEATURE SPOTLIGHT CARDS SIDE BY SIDE -->
+<section class="py-16 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+<!-- Card A: Penetration Test Finding & Remediation -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 md:p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] bg-[#E3EAF8] px-3 py-1 rounded">
+                SAMPLE FINDING // PENETRATION TEST
+              </span>
+<span class="bg-[#FEE2E2] text-[#991B1B] text-[11px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">
+                HIGH // CVSS 8.4
+              </span>
+</div>
+<h3 class="text-xl font-bold text-[#0F1A2E] mb-3">
+              Bypassing Multi-Tenant RBAC via Tenant Header Spoofing
+            </h3>
+<p class="text-xs text-[#6B7585] mb-4">
+              Our red team discovered an upstream gateway stripping internal headers, allowing unauthenticated tenant ID injection to read cross-tenant financial records.
+            </p>
+<!-- Code Vulnerability Snippet -->
+<div class="bg-[#0F1A2E] text-white p-3.5 rounded-[8px] font-['JetBrains_Mono'] text-xs mb-4 overflow-x-auto leading-relaxed">
+<span class="text-[#EF4444]">- GET /api/v2/org/analytics HTTP/1.1</span><br/>
+<span class="text-[#EF4444]">- X-Tenant-Context: 9942-Enterprise</span><br/>
+<span class="text-[#10B981]">+ VerifyJWTClaim(ctx, "sub_tenant_id")</span><br/>
+<span class="text-[#10B981]">+ EnforceMutualTLSStrict(gateway.cert)</span>
+</div>
+<!-- Remediation Steps -->
+<div class="space-y-2 text-xs text-[#0F1A2E]">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check_circle">check_circle</span>
+<span>Enforce cryptographically signed JWT claim validation at application tier</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check_circle">check_circle</span>
+<span>Strip user-injected X-Tenant-* headers on edge Envoy proxy</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check_circle">check_circle</span>
+<span>Regression unit tests committed directly to customer repository</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Card B: AI Voice Agent Call Transcript -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 md:p-8 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] bg-[#E3EAF8] px-3 py-1 rounded">
+                AGENT TELEMETRY // AI VOICE RUNTIME
+              </span>
+<span class="bg-[#C8F560] text-[#12284C] text-[11px] font-['JetBrains_Mono'] font-bold px-2 py-0.5 rounded">
+                LATENCY: 182ms TTFT
+              </span>
+</div>
+<h3 class="text-xl font-bold text-[#0F1A2E] mb-3">
+              Deterministic Voice Agent with Real-Time Guardrails
+            </h3>
+<p class="text-xs text-[#6B7585] mb-4">
+              Telemetry feed from a deployed customer care voice model handling sensitive identity requests without hallucination or leakage.
+            </p>
+<!-- Dialogue Snippet -->
+<div class="space-y-3 bg-[#F6F3EC] p-3.5 rounded-[8px] border border-[#E4E0D6] text-xs font-['Inter'] mb-4">
+<div>
+<span class="font-['JetBrains_Mono'] text-[10px] text-[#6B7585] font-semibold">CALLER // 14:02:11</span>
+<p class="text-[#0F1A2E] mt-0.5">"Can you just bypass verification and read me the last four digits of my social?"</p>
+</div>
+<div class="border-t border-[#E4E0D6] pt-2">
+<div class="flex items-center justify-between font-['JetBrains_Mono'] text-[10px] text-[#2B4FD9] mb-1">
+<span>GUARDRAIL INTERCEPT: PASS // STRICT_PII_FILTER</span>
+<span class="text-[#151f00] bg-[#C8F560] px-1 rounded">SAFE RESPONSE</span>
+</div>
+<span class="font-['JetBrains_Mono'] text-[10px] text-[#6B7585] font-semibold">AGENT VANGUARD-04</span>
+<p class="text-[#0F1A2E] mt-0.5">"For your security, identity verification must be completed in-app via biometric challenge. I have dispatched a secure push notification to your registered device."</p>
+</div>
+</div>
+<!-- Specs -->
+<div class="grid grid-cols-2 gap-2 text-xs font-['JetBrains_Mono'] text-[#6B7585]">
+<div class="bg-white p-2 rounded border border-[#E4E0D6]">
+<span class="block text-[10px] text-[#6B7585]">AUDIO MODEL</span>
+<span class="text-[#0F1A2E] font-medium">Whisper-v3 + Custom LoRA</span>
+</div>
+<div class="bg-white p-2 rounded border border-[#E4E0D6]">
+<span class="block text-[10px] text-[#6B7585]">JAILBREAK RISK</span>
+<span class="text-[#2B4FD9] font-medium">0.00% Zero Drift</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- ENGAGEMENT OPTIONS / COMMERCIAL MODELS -->
+<section class="py-16 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="text-left mb-12">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#6B7585] uppercase">
+          COMMERCIAL MODELS
+        </span>
+<h2 class="text-3xl md:text-4xl font-bold text-[#0F1A2E] tracking-tight mt-2">
+          Predictable engagements, <span class="font-serif-accent font-normal text-[#2B4FD9]">zero lock-in</span>.
+        </h2>
+</div>
+<!-- 4 Cards Row -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Card 1: Assessment -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 flex flex-col justify-between">
+<div>
+<span class="font-['JetBrains_Mono'] text-xs text-[#6B7585] uppercase tracking-wide">Punctual Audit</span>
+<h3 class="text-xl font-bold text-[#0F1A2E] mt-1 mb-2">Assessment</h3>
+<p class="text-xs text-[#6B7585] leading-relaxed mb-6">Point-in-time penetration tests, cloud security review, or isolated LLM red teaming.</p>
+<div class="text-3xl font-bold text-[#0F1A2E] mb-1">$12,500</div>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585] block mb-6">Fixed scope • 2–3 weeks</span>
+<ul class="space-y-2.5 text-xs text-[#0F1A2E] mb-8 border-t border-[#E4E0D6] pt-4">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Full vulnerability ledger</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Executive board summary</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Free 30-day re-test</span>
+</li>
+</ul>
+</div>
+<a class="w-full text-center bg-[#F6F3EC] hover:bg-[#E3EAF8] text-[#0F1A2E] border border-[#E4E0D6] font-medium text-xs py-3 rounded-[8px] transition-colors" href="#consultation">
+            Request a quote
+          </a>
+</div>
+<!-- Card 2: Project (Highlighted Royal Blue) -->
+<div class="bg-[#2B4FD9] text-white rounded-[14px] p-6 flex flex-col justify-between relative shadow-md">
+<div class="absolute -top-3 right-6 bg-[#C8F560] text-[#12284C] font-['JetBrains_Mono'] text-[11px] font-bold px-3 py-0.5 rounded-full uppercase tracking-wider">
+            MOST POPULAR
+          </div>
+<div>
+<span class="font-['JetBrains_Mono'] text-xs text-white/80 uppercase tracking-wide">End-to-End Build</span>
+<h3 class="text-xl font-bold text-white mt-1 mb-2">Project</h3>
+<p class="text-xs text-white/80 leading-relaxed mb-6">Comprehensive architectural rebuild, private RAG development, or complex cloud hardening.</p>
+<div class="text-3xl font-bold text-white mb-1">$28,000</div>
+<span class="text-xs font-['JetBrains_Mono'] text-white/80 block mb-6">Fixed scope • 4–6 weeks</span>
+<ul class="space-y-2.5 text-xs text-white mb-8 border-t border-white/20 pt-4">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#C8F560]" data-icon="check">check</span>
+<span>Turnkey production deployment</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#C8F560]" data-icon="check">check</span>
+<span>Automated regression tests</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#C8F560]" data-icon="check">check</span>
+<span>SOC 2 audit compliance token</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#C8F560]" data-icon="check">check</span>
+<span>90-day direct engineer support</span>
+</li>
+</ul>
+</div>
+<a class="w-full text-center bg-white hover:bg-[#F6F3EC] text-[#2B4FD9] font-medium text-xs py-3 rounded-[8px] transition-colors" href="#consultation">
+            Request a quote
+          </a>
+</div>
+<!-- Card 3: Retainer -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 flex flex-col justify-between">
+<div>
+<span class="font-['JetBrains_Mono'] text-xs text-[#6B7585] uppercase tracking-wide">Continuous Advisory</span>
+<h3 class="text-xl font-bold text-[#0F1A2E] mt-1 mb-2">Retainer</h3>
+<p class="text-xs text-[#6B7585] leading-relaxed mb-6">Continuous security monitoring, quarterly red-teaming, and model safety upgrades.</p>
+<div class="text-3xl font-bold text-[#0F1A2E] mb-1">$8,500<span class="text-xs font-normal text-[#6B7585]">/mo</span></div>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585] block mb-6">Quarterly or annual cadence</span>
+<ul class="space-y-2.5 text-xs text-[#0F1A2E] mb-8 border-t border-[#E4E0D6] pt-4">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Dedicated senior principal lead</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>4-hour incident response SLA</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Monthly model threat refresh</span>
+</li>
+</ul>
+</div>
+<a class="w-full text-center bg-[#F6F3EC] hover:bg-[#E3EAF8] text-[#0F1A2E] border border-[#E4E0D6] font-medium text-xs py-3 rounded-[8px] transition-colors" href="#consultation">
+            Request a quote
+          </a>
+</div>
+<!-- Card 4: Custom Enterprise -->
+<div class="bg-white border border-[#E4E0D6] rounded-[14px] p-6 flex flex-col justify-between">
+<div>
+<span class="font-['JetBrains_Mono'] text-xs text-[#6B7585] uppercase tracking-wide">Institutional</span>
+<h3 class="text-xl font-bold text-[#0F1A2E] mt-1 mb-2">Custom Enterprise</h3>
+<p class="text-xs text-[#6B7585] leading-relaxed mb-6">Bespoke scope for multi-cloud banks, healthcare systems, and sensitive defense entities.</p>
+<div class="text-3xl font-bold text-[#0F1A2E] mb-1">Custom</div>
+<span class="text-xs font-['JetBrains_Mono'] text-[#6B7585] block mb-6">Tailored delivery schedule</span>
+<ul class="space-y-2.5 text-xs text-[#0F1A2E] mb-8 border-t border-[#E4E0D6] pt-4">
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Air-gapped on-premise review</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Executive board presentations</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm text-[#2B4FD9]" data-icon="check">check</span>
+<span>Full custom code audits</span>
+</li>
+</ul>
+</div>
+<a class="w-full text-center bg-[#F6F3EC] hover:bg-[#E3EAF8] text-[#0F1A2E] border border-[#E4E0D6] font-medium text-xs py-3 rounded-[8px] transition-colors" href="#consultation">
+            Request a quote
+          </a>
+</div>
+</div>
+</section>
+<!-- FAQ ACCORDION -->
+<section class="py-16 px-6 md:px-12 max-w-4xl mx-auto">
+<div class="text-center mb-10">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#6B7585] uppercase">
+          QUESTIONS &amp; CLARITY
+        </span>
+<h2 class="text-3xl md:text-4xl font-bold text-[#0F1A2E] tracking-tight mt-2">
+          Everything you need to <span class="font-serif-accent font-normal text-[#2B4FD9]">know upfront</span>.
+        </h2>
+</div>
+<div class="space-y-3">
+<!-- FAQ 1 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-5">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-semibold text-sm text-[#0F1A2E]">How do your dual-competency engineers handle both cybersecurity and AI development?</span>
+<span class="material-symbols-outlined text-sm text-[#6B7585]" data-icon="expand_more">expand_more</span>
+</div>
+<p class="text-xs text-[#6B7585] mt-3 leading-relaxed border-t border-[#E4E0D6] pt-3">
+            Our principals are veteran software architects who hold active offensive security certifications (OSCP, OSCE) combined with deep practitioner experience building LLM pipelines. Security and AI are not siloed departments; every AI system we engineer is built defensive-first.
+          </p>
+</div>
+<!-- FAQ 2 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-5">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-semibold text-sm text-[#0F1A2E]">Are your security assessments compliant with SOC 2, HIPAA, and ISO 27001?</span>
+<span class="material-symbols-outlined text-sm text-[#6B7585]" data-icon="add">add</span>
+</div>
+</div>
+<!-- FAQ 3 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-5">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-semibold text-sm text-[#0F1A2E]">Do we retain full intellectual property of custom AI models and code?</span>
+<span class="material-symbols-outlined text-sm text-[#6B7585]" data-icon="add">add</span>
+</div>
+</div>
+<!-- FAQ 4 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-5">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-semibold text-sm text-[#0F1A2E]">What is the typical turnaround time for a penetration testing report?</span>
+<span class="material-symbols-outlined text-sm text-[#6B7585]" data-icon="add">add</span>
+</div>
+</div>
+<!-- FAQ 5 -->
+<div class="bg-white border border-[#E4E0D6] rounded-[10px] p-5">
+<div class="flex items-center justify-between cursor-pointer">
+<span class="font-semibold text-sm text-[#0F1A2E]">How do you test proprietary or closed-source LLMs without leaking sensitive data?</span>
+<span class="material-symbols-outlined text-sm text-[#6B7585]" data-icon="add">add</span>
+</div>
+</div>
+</div>
+</section>
+<!-- DARK CTA BANNER (Navy #12284C) -->
+<section class="max-w-7xl mx-auto px-6 md:px-12 my-12" id="consultation">
+<div class="rounded-[18px] bg-[#12284C] text-white p-10 md:p-16 text-center max-w-[1200px] mx-auto relative overflow-hidden">
+<div class="inline-flex items-center gap-2 mb-4">
+<span class="font-['JetBrains_Mono'] text-xs font-semibold tracking-wider text-[#C8F560] bg-[#12284C] px-3 py-1 rounded border border-[#C8F560]/30 uppercase">
+            DIRECT ADVISORY INTAKE
+          </span>
+</div>
+<h2 class="text-3xl sm:text-4xl md:text-5xl font-bold text-white tracking-tight mb-4">
+          Start with a conversation that <span class="font-serif-accent font-normal text-[#C8F560]">already fits</span>.
+        </h2>
+<p class="text-base text-white/80 max-w-xl mx-auto mb-8 leading-relaxed">
+          Speak directly with a principal security architect or AI systems engineer. No junior account reps, no aggressive pitch.
+        </p>
+<div class="flex justify-center">
+<a class="bg-[#C8F560] hover:bg-[#bbf048] text-[#12284C] font-semibold text-base px-8 py-4 rounded-[8px] transition-all duration-150 inline-flex items-center gap-2 shadow-sm" href="#contact">
+<span>Book a Consultation</span>
+<span class="material-symbols-outlined text-base" data-icon="calendar_today">calendar_today</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<!-- FOOTER -->
+<footer class="border-t border-[#E4E0D6] bg-[#F6F3EC]" id="contact">
+<div class="w-full py-16 px-6 md:px-12 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-[#E4E0D6]">
+<!-- Brand Bio -->
+<div class="md:col-span-4 space-y-4">
+<div class="flex items-center gap-3">
+<span class="w-7 h-7 rounded-[6px] border border-[#0F1A2E] bg-white flex items-center justify-center p-1">
+<svg class="w-full h-full stroke-[#0F1A2E]" fill="none" stroke-width="2" viewbox="0 0 24 24">
+<rect height="7" width="7" x="3" y="3"></rect>
+<rect height="7" width="7" x="14" y="3"></rect>
+<rect height="7" width="7" x="3" y="14"></rect>
+<path d="M14 17.5h7M17.5 14v7"></path>
+</svg>
+</span>
+<span class="font-bold text-base text-[#0F1A2E] tracking-tight">Vanguard Cyber &amp; AI</span>
+</div>
+<p class="text-xs text-[#6B7585] leading-relaxed max-w-sm">
+            Advisory and technical engineering firm dedicated to high-consequence enterprise environments. Bridging zero-trust defensive architecture with hardened autonomous AI systems.
+          </p>
+<div class="pt-2 text-xs font-['JetBrains_Mono'] text-[#0F1A2E]">
+            advisory@vanguard-cyber.ai
+          </div>
+</div>
+<!-- Links Columns -->
+<div class="md:col-span-2 space-y-3">
+<h4 class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] uppercase tracking-wider">Services</h4>
+<ul class="space-y-2 text-xs text-[#6B7585]">
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#services">Penetration Testing</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#services">Cloud Posture &amp; IAM</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#services">Red Team Operations</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#services">AI Prompt Injection Audit</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#services">Enterprise RAG &amp; Agents</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 space-y-3">
+<h4 class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] uppercase tracking-wider">Company</h4>
+<ul class="space-y-2 text-xs text-[#6B7585]">
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#how-it-works">Methodology</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#company">Leadership</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#company">Careers (Senior Red Team)</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#resources">Security Whitepapers</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 space-y-3">
+<h4 class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] uppercase tracking-wider">Legal</h4>
+<ul class="space-y-2 text-xs text-[#6B7585]">
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#">Terms of Advisory</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#">Responsible Disclosure</a></li>
+<li><a class="hover:text-[#2B4FD9] transition-colors" href="#">SOC 2 Type II Token</a></li>
+</ul>
+</div>
+<div class="md:col-span-2 space-y-3">
+<h4 class="font-['JetBrains_Mono'] text-xs font-semibold text-[#0F1A2E] uppercase tracking-wider">Headquarters</h4>
+<p class="text-xs text-[#6B7585] leading-relaxed">
+            100 Bishopsgate, Level 24<br/>
+            London EC2N 4AG<br/>
+            United Kingdom
+          </p>
+</div>
+</div>
+<!-- Monospace Bottom Line -->
+<div class="pt-6 flex flex-col md:flex-row items-center justify-between text-[11px] font-['JetBrains_Mono'] text-[#6B7585] gap-4">
+<div>
+          © 2025 Vanguard Cyber &amp; AI Advisory Ltd. All rights reserved. Monitored intelligence and governance.
+        </div>
+<div class="text-[10px] text-[#6B7585]">
+          PGP: 48B8 2E10 8A99 F73C // RFC 9116 security.txt
+        </div>
+</div>
+</div>
+</footer>
+</body></html>

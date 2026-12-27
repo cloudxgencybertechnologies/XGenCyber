@@ -1,0 +1,914 @@
+{
+    "services": [
+        {
+            "slug": "web-application-penetration-testing",
+            "overview": [
+                "We test your web application the way an attacker would approach it, combining manual testing with automated tooling to find weaknesses in authentication, access control, input handling, business logic and APIs. The goal is a clear picture of what can actually be exploited and how much damage it could do.",
+                "Testing is scoped with you in advance: which applications and environments are in scope, which user roles we test with, and what is off limits. Findings are written up with the steps needed to reproduce them, so your developers can confirm and fix each issue."
+            ],
+            "audience": [
+                {
+                    "title": "Teams shipping a web product",
+                    "text": "Companies launching a new application or a major release that want it tested before real users and data are exposed."
+                },
+                {
+                    "title": "Businesses handling customer data",
+                    "text": "Organizations whose applications store or process personal, financial or other sensitive information."
+                },
+                {
+                    "title": "Teams asked for independent evidence",
+                    "text": "Companies that need a third-party test report to answer customer security questionnaires or contract requirements."
+                }
+            ],
+            "deliverables": [
+                "A written report with every finding ranked by severity",
+                "Step-by-step reproduction details for each issue",
+                "A recommended fix for each finding, written for developers",
+                "A short summary for non-technical stakeholders",
+                "A walkthrough call to discuss results and priorities",
+                "Retesting of fixed issues to confirm they are resolved"
+            ],
+            "processSteps": [
+                {
+                    "title": "Scope and rules",
+                    "text": "Agree the applications, environments, test accounts and user roles in scope, the testing window, and anything that must not be touched."
+                },
+                {
+                    "title": "Map the application",
+                    "text": "Map pages, endpoints, roles and data flows to understand where an attacker would look first."
+                },
+                {
+                    "title": "Test and confirm",
+                    "text": "Combine manual testing with automated tools, and confirm each suspected issue before it is reported."
+                },
+                {
+                    "title": "Report and retest",
+                    "text": "Deliver findings with reproduction steps and fixes, then retest the issues you have fixed."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Will testing affect my live application?",
+                    "answer": "We agree the approach during scoping. Many teams choose a staging environment that mirrors production. Where testing on production is needed, we agree timing and limits in advance so that disruption is avoided."
+                },
+                {
+                    "question": "What do you need from us to start?",
+                    "answer": "The URLs or environments in scope, test accounts for each user role, and a technical contact who can answer questions. If your application has an API, its documentation helps."
+                }
+            ]
+        },
+        {
+            "slug": "mobile-app-security-testing",
+            "overview": [
+                "We test Android and iOS apps for weaknesses in how they store data on the device, handle authentication, communicate over the network and talk to your backend. Many serious issues sit in the APIs behind an app, so those are tested alongside the app itself.",
+                "The scope, platforms and test builds are agreed with you in advance. Each finding is documented with the steps to reproduce it and a recommended fix, so your mobile and backend developers can act on it directly."
+            ],
+            "audience": [
+                {
+                    "title": "Teams shipping a mobile app",
+                    "text": "Companies releasing a new app or a major update that want it tested before it reaches users."
+                },
+                {
+                    "title": "Apps that handle sensitive data",
+                    "text": "Products that store credentials, personal details, payments or health and financial information on a device."
+                },
+                {
+                    "title": "Teams with an API behind the app",
+                    "text": "Organizations whose app depends on a backend that should be tested as part of the same exercise."
+                }
+            ],
+            "deliverables": [
+                "A report with findings ranked by severity",
+                "Reproduction steps for each issue, for app and API",
+                "Recommended fixes for mobile and backend developers",
+                "A summary of the risks for non-technical stakeholders",
+                "A results walkthrough call",
+                "Retesting of fixed issues"
+            ],
+            "processSteps": [
+                {
+                    "title": "Agree scope and builds",
+                    "text": "Confirm platforms, app versions, test builds, test accounts and the backend endpoints in scope."
+                },
+                {
+                    "title": "Analyze the app",
+                    "text": "Review how the app stores data, handles sessions and secrets, and which network calls it makes."
+                },
+                {
+                    "title": "Test app and API",
+                    "text": "Test the app on a device and test the APIs it uses, confirming each issue before it is reported."
+                },
+                {
+                    "title": "Report and retest",
+                    "text": "Deliver findings and fixes, then retest the issues you have resolved."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Which platforms do you test?",
+                    "answer": "Android and iOS apps. Tell us which platforms and versions are in scope, and we agree test builds and devices during scoping."
+                },
+                {
+                    "question": "Do you test the backend too?",
+                    "answer": "The APIs the app talks to are part of the testing, since many weaknesses sit on the server side. We confirm the exact endpoints during scoping."
+                }
+            ]
+        },
+        {
+            "slug": "cloud-security-assessment",
+            "overview": [
+                "We review your cloud accounts and configuration to find misconfigurations, excessive permissions and exposed data. The review looks at how identities, storage, networking and logging are set up, and where a mistake could give an attacker an easy way in.",
+                "The review is read-only. We agree the accounts and services in scope, ask for access limited to the review, and report what we find so your team decides what to change."
+            ],
+            "audience": [
+                {
+                    "title": "Teams moving to the cloud",
+                    "text": "Organizations that have recently migrated or launched in the cloud and want an independent check of the setup."
+                },
+                {
+                    "title": "Fast-growing environments",
+                    "text": "Companies where accounts, permissions and services have grown quickly and no one has reviewed them as a whole."
+                },
+                {
+                    "title": "Teams preparing for customer reviews",
+                    "text": "Businesses that expect questions about how their cloud environment is secured."
+                }
+            ],
+            "deliverables": [
+                "A report of findings ranked by risk",
+                "An overview of permissions and exposure that need attention",
+                "Practical fixes your team can apply",
+                "A summary for management",
+                "A walkthrough call to agree priorities",
+                "A follow-up check of the fixes you make"
+            ],
+            "processSteps": [
+                {
+                    "title": "Agree scope and access",
+                    "text": "Confirm the accounts, projects and services in scope, and set up read-only access limited to the review."
+                },
+                {
+                    "title": "Collect configuration",
+                    "text": "Gather configuration and permission data and map how the environment is put together."
+                },
+                {
+                    "title": "Analyze risks",
+                    "text": "Look for misconfigurations, excessive permissions and exposed data, and rank them by likely impact."
+                },
+                {
+                    "title": "Report and follow up",
+                    "text": "Deliver findings with recommended fixes, then check the changes you have made."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Do you need admin access to our cloud accounts?",
+                    "answer": "We ask for read-only access scoped to the review, agreed during scoping. We do not need permission to change your configuration."
+                },
+                {
+                    "question": "Will the review change anything in our environment?",
+                    "answer": "No. The review is read-only. We report what we find and you decide what to change."
+                }
+            ]
+        },
+        {
+            "slug": "network-security-audit",
+            "overview": [
+                "We review your network design, devices and exposure to identify gaps in segmentation and access control. The audit looks at how traffic is separated, which services are reachable and who can reach what, so that an attacker who gets a foothold cannot easily move around.",
+                "The scope and the checks we run are agreed in advance, and we keep them non-disruptive. You receive a prioritized list of gaps with practical recommendations for closing them."
+            ],
+            "audience": [
+                {
+                    "title": "Networks that have grown over time",
+                    "text": "Organizations whose network has changed through new offices, systems or acquisitions without a full review."
+                },
+                {
+                    "title": "Teams preparing for compliance",
+                    "text": "Businesses that need to show how their network is separated and controlled."
+                },
+                {
+                    "title": "Businesses with remote access",
+                    "text": "Companies that rely on VPNs or remote administration and want to confirm that exposure is under control."
+                }
+            ],
+            "deliverables": [
+                "A report of network security gaps ranked by risk",
+                "A summary of exposed services and access paths",
+                "Findings on segmentation and access control",
+                "Prioritized recommendations",
+                "A walkthrough call with your IT team",
+                "A follow-up check of the fixes you make"
+            ],
+            "processSteps": [
+                {
+                    "title": "Scope and inventory",
+                    "text": "Agree the networks and devices in scope and collect the information we need to understand the design."
+                },
+                {
+                    "title": "Review design and rules",
+                    "text": "Review segmentation, firewall rules, device configuration and the path between networks."
+                },
+                {
+                    "title": "Check exposure",
+                    "text": "Run agreed, non-disruptive checks to see which services are reachable and from where."
+                },
+                {
+                    "title": "Report and follow up",
+                    "text": "Deliver prioritized findings and recommendations, then check the changes you make."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Do you need access to our devices?",
+                    "answer": "Usually we review configuration exports and run agreed, non-disruptive checks from an agreed location. What we access is defined in the scope."
+                },
+                {
+                    "question": "Is this the same as a vulnerability assessment?",
+                    "answer": "They overlap. A network audit focuses on design, segmentation and access control, while a vulnerability assessment looks for known weaknesses in systems. They can be combined."
+                }
+            ]
+        },
+        {
+            "slug": "vulnerability-assessment",
+            "overview": [
+                "We scan and review your systems to identify known vulnerabilities, rank them by risk and report them in a form your team can act on. An assessment gives you broad coverage across many systems, which makes it useful for finding what needs patching first.",
+                "Results are reviewed by a person before they reach you, so that obvious false positives are removed and findings are put in context. The scope is agreed in advance, including which systems are scanned and when."
+            ],
+            "audience": [
+                {
+                    "title": "Teams with many systems to keep patched",
+                    "text": "Organizations that want a ranked view of what to fix first across servers, applications and devices."
+                },
+                {
+                    "title": "Businesses on a regular review cycle",
+                    "text": "Companies that assess their systems on a schedule or after major changes."
+                },
+                {
+                    "title": "Teams answering customer or audit requests",
+                    "text": "Organizations that need documented evidence of how they find and manage vulnerabilities."
+                }
+            ],
+            "deliverables": [
+                "A report listing vulnerabilities ranked by risk",
+                "Findings reviewed to remove obvious false positives",
+                "Recommended remediation for each issue",
+                "A summary for management",
+                "A results walkthrough call",
+                "A rescan of the systems you have fixed"
+            ],
+            "processSteps": [
+                {
+                    "title": "Agree scope and timing",
+                    "text": "Confirm the systems in scope, the scan windows and any systems that need special care."
+                },
+                {
+                    "title": "Scan and collect",
+                    "text": "Run the agreed scans and gather the results across the systems in scope."
+                },
+                {
+                    "title": "Review and rank",
+                    "text": "Review the results, remove obvious false positives and rank what remains by risk."
+                },
+                {
+                    "title": "Report and rescan",
+                    "text": "Deliver the report with remediation advice, then rescan the systems you have fixed."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "How is this different from a penetration test?",
+                    "answer": "An assessment looks broadly for known weaknesses and ranks them. A penetration test goes deeper on selected systems and tries to exploit weaknesses to show real impact. Many teams use both."
+                },
+                {
+                    "question": "How often should we run an assessment?",
+                    "answer": "Many organizations run assessments on a regular schedule and after major changes. We help you choose a frequency that fits how often your systems change."
+                }
+            ]
+        },
+        {
+            "slug": "red-team-assessment",
+            "overview": [
+                "A red team assessment is a realistic, goal-driven attack simulation. Instead of listing every weakness, we agree objectives with you, such as reaching a particular system or dataset, and try to achieve them while testing how well your people, processes and technology detect and respond.",
+                "The exercise runs under agreed rules of engagement that set boundaries, define who is informed and describe how it can be stopped safely. Afterwards you receive a clear account of what we did, what was detected and where defenses can improve."
+            ],
+            "audience": [
+                {
+                    "title": "Organizations with security monitoring",
+                    "text": "Teams that have detection and response capability and want to see how it performs against a realistic attacker."
+                },
+                {
+                    "title": "Teams that have already tested the basics",
+                    "text": "Companies that have completed penetration tests and want to challenge their defenses end to end."
+                },
+                {
+                    "title": "Leadership seeking real evidence",
+                    "text": "Executives who want to understand how far an attacker could get and how quickly it would be noticed."
+                }
+            ],
+            "deliverables": [
+                "An attack narrative covering what was done and what was achieved",
+                "A timeline of actions to compare with your detection logs",
+                "Findings ranked by impact",
+                "Recommendations to improve detection and response",
+                "A debrief session with your security team",
+                "A summary for leadership"
+            ],
+            "processSteps": [
+                {
+                    "title": "Objectives and rules",
+                    "text": "Agree the objectives, boundaries, who is informed and the safeguards for stopping the exercise."
+                },
+                {
+                    "title": "Plan the scenario",
+                    "text": "Design realistic attack paths based on the agreed objectives and your environment."
+                },
+                {
+                    "title": "Run the exercise",
+                    "text": "Carry out the simulation within the rules of engagement and record every action."
+                },
+                {
+                    "title": "Debrief",
+                    "text": "Walk through the timeline with your team, compare it to what was detected and agree improvements."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Is a red team assessment the same as a penetration test?",
+                    "answer": "No. A penetration test aims to find as many weaknesses as possible in a defined target. A red team assessment pursues specific objectives and also tests detection and response."
+                },
+                {
+                    "question": "Will our security team know about the exercise?",
+                    "answer": "That is agreed in advance. Some exercises involve only a small group who know, so that normal detection and response can be observed. The rules of engagement state who is informed and how the exercise can be stopped."
+                }
+            ]
+        },
+        {
+            "slug": "incident-response",
+            "overview": [
+                "If you suspect or have confirmed a security incident, we help you contain it, work out what happened and recover safely. We work alongside your team, focus first on stopping further damage, and take care to preserve the evidence needed to understand the incident.",
+                "You receive a clear account of the timeline, the systems and data affected, and the steps needed to recover and to reduce the chance of a repeat. The findings are written so that they can be shared with management and, where needed, with customers or regulators."
+            ],
+            "audience": [
+                {
+                    "title": "Organizations facing a suspected breach",
+                    "text": "Teams that have seen unusual activity, ransomware, account takeover or data exposure and need help quickly."
+                },
+                {
+                    "title": "Teams without in-house responders",
+                    "text": "Businesses with IT staff but no dedicated experience in investigating security incidents."
+                },
+                {
+                    "title": "Businesses that must explain what happened",
+                    "text": "Organizations that need a documented account for management, customers or regulators."
+                }
+            ],
+            "deliverables": [
+                "A timeline of the incident",
+                "A summary of the systems and data affected",
+                "Containment and recovery recommendations",
+                "Notes on evidence handling",
+                "A written report for management",
+                "Recommendations to prevent a repeat"
+            ],
+            "processSteps": [
+                {
+                    "title": "Triage",
+                    "text": "Gather the facts, understand what is affected and decide the first priorities with your team."
+                },
+                {
+                    "title": "Contain",
+                    "text": "Take agreed steps to stop the activity and limit further damage while preserving evidence."
+                },
+                {
+                    "title": "Investigate",
+                    "text": "Work out how the attacker got in, what they did and which systems and data were affected."
+                },
+                {
+                    "title": "Recover and report",
+                    "text": "Support recovery, then document findings and recommendations to reduce the chance of a repeat."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "What should we do if we think we have been breached?",
+                    "answer": "Contact us as soon as possible and avoid wiping or rebuilding affected systems, since that can destroy evidence. Disconnect affected devices from the network if you can do so safely, and write down what you have seen and when."
+                },
+                {
+                    "question": "How quickly can you start?",
+                    "answer": "Availability depends on the situation. Describe what has happened through the contact page and we will confirm how we can help and how soon."
+                }
+            ]
+        },
+        {
+            "slug": "security-awareness-training",
+            "overview": [
+                "Most security incidents involve a person at some point, whether through a convincing phishing email, a weak password or a document sent to the wrong place. Our training helps staff recognize common threats and know what to do and who to tell when something looks wrong.",
+                "Sessions are written in plain language for people without a technical background, with practical examples that reflect how your team actually works. We agree the topics and format with you in advance."
+            ],
+            "audience": [
+                {
+                    "title": "All-staff teams",
+                    "text": "Organizations that want every employee to understand the basics of phishing, passwords and safe handling of data."
+                },
+                {
+                    "title": "New employees",
+                    "text": "Teams that want security to be part of onboarding from the first week."
+                },
+                {
+                    "title": "Organizations after a close call",
+                    "text": "Businesses that have seen a phishing attempt or incident and want to help staff respond better next time."
+                }
+            ],
+            "deliverables": [
+                "Training content tailored to your organization",
+                "Practical examples of phishing and other common threats",
+                "Clear guidance on how to report something suspicious",
+                "Reference material for participants",
+                "A summary of the topics covered",
+                "Suggestions for follow-up"
+            ],
+            "processSteps": [
+                {
+                    "title": "Understand your organization",
+                    "text": "Learn how your team works, which tools they use and which threats are most relevant."
+                },
+                {
+                    "title": "Tailor the content",
+                    "text": "Prepare examples and exercises that reflect your environment, in plain language."
+                },
+                {
+                    "title": "Deliver the training",
+                    "text": "Run the sessions in the format agreed with you."
+                },
+                {
+                    "title": "Follow up",
+                    "text": "Share a summary and suggest ways to keep the lessons fresh."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Is the training technical?",
+                    "answer": "No. It is written for people without a technical background and focuses on what to notice and what to do."
+                },
+                {
+                    "question": "Can it be delivered to remote teams?",
+                    "answer": "The delivery format is agreed during scoping, including options for remote and on-site sessions."
+                }
+            ]
+        },
+        {
+            "slug": "corporate-awareness-training",
+            "overview": [
+                "Different roles face different risks. Finance teams are targeted with payment fraud, developers handle secrets and code, and leaders are targeted because of their access and authority. Our role-based programs give each group training that fits what they do.",
+                "We design the program with you, deliver it in sessions and provide material people can return to. You receive a summary of what was covered and recommendations for what to do next."
+            ],
+            "audience": [
+                {
+                    "title": "Organizations with varied roles",
+                    "text": "Companies where finance, engineering, support and leadership face different threats and need different training."
+                },
+                {
+                    "title": "Teams building a program",
+                    "text": "Businesses that want a structured security training program, not a one-off session."
+                },
+                {
+                    "title": "Organizations asked to show staff training",
+                    "text": "Companies that need to explain how their staff are trained on security."
+                }
+            ],
+            "deliverables": [
+                "A program outline with content for each role",
+                "Trainer-led sessions for each group",
+                "Reference material for participants",
+                "A summary of topics and observations",
+                "Recommendations for follow-up training",
+                "Optional refresher content"
+            ],
+            "processSteps": [
+                {
+                    "title": "Identify roles and risks",
+                    "text": "Agree which groups need training and which threats matter most to each."
+                },
+                {
+                    "title": "Design the program",
+                    "text": "Prepare content and exercises for each role, in language that suits the audience."
+                },
+                {
+                    "title": "Deliver the sessions",
+                    "text": "Run the training in the agreed format and schedule."
+                },
+                {
+                    "title": "Review and plan next steps",
+                    "text": "Summarize the topics covered and recommend how to keep improving."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "How is this different from general awareness training?",
+                    "answer": "General training gives everyone the same basics. A role-based program adds content for the specific risks each group faces, such as payment fraud for finance or secrets handling for developers."
+                },
+                {
+                    "question": "Can sessions cover our own policies?",
+                    "answer": "Yes, if you share them. We can reference your policies and procedures so that staff learn what is expected at your organization."
+                }
+            ]
+        },
+        {
+            "slug": "cybersecurity-workshops",
+            "overview": [
+                "Our workshops are interactive sessions that give teams hands-on experience with a security topic, from spotting phishing to understanding how web applications are attacked. People learn faster when they try things, so the sessions include exercises and discussion, not only slides.",
+                "Topics, length and level are agreed with you in advance. Sessions can be run for a single team, an internal event or a wider audience."
+            ],
+            "audience": [
+                {
+                    "title": "Teams building skills",
+                    "text": "Groups that want practical experience with a security topic relevant to their work."
+                },
+                {
+                    "title": "Event organizers",
+                    "text": "People planning an internal day, meetup or conference who want a security session for the audience."
+                },
+                {
+                    "title": "Organizations starting a security program",
+                    "text": "Teams that want a lively introduction to security before committing to a larger program."
+                }
+            ],
+            "deliverables": [
+                "A session plan agreed in advance",
+                "An interactive session with exercises",
+                "Slides and handouts for participants",
+                "Time for questions and discussion",
+                "A list of resources for further learning"
+            ],
+            "processSteps": [
+                {
+                    "title": "Choose the topic",
+                    "text": "Agree the topic, the audience, the level and the length."
+                },
+                {
+                    "title": "Prepare the session",
+                    "text": "Build exercises and examples that suit the group."
+                },
+                {
+                    "title": "Run the workshop",
+                    "text": "Deliver the session with exercises and discussion."
+                },
+                {
+                    "title": "Share materials",
+                    "text": "Provide handouts and resources for further learning."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "How long is a session?",
+                    "answer": "It can range from a short talk to a half-day workshop. The length is set by the topic and the audience."
+                },
+                {
+                    "question": "How many participants can attend?",
+                    "answer": "Group size is agreed in advance, because interactive exercises work best when the group is matched to the format."
+                }
+            ]
+        },
+        {
+            "slug": "ai-automation-services",
+            "overview": [
+                "We help you find repetitive work that AI and integrations can take over, then build automations that fit into the tools you already use. Typical examples include sorting and routing requests, extracting information from documents, drafting replies for review and keeping systems in sync.",
+                "We design automations with humans in the loop wherever a mistake would be costly, and we consider security from the start: what data the automation can see, what it is allowed to do and how its actions are recorded."
+            ],
+            "audience": [
+                {
+                    "title": "Teams with repetitive manual work",
+                    "text": "Operations, support and admin teams spending time on tasks that follow clear patterns."
+                },
+                {
+                    "title": "Businesses with scattered tools",
+                    "text": "Companies that copy information between systems by hand and want those systems to work together."
+                },
+                {
+                    "title": "Teams exploring AI but unsure where to start",
+                    "text": "Organizations that want practical advice on which processes are worth automating."
+                }
+            ],
+            "deliverables": [
+                "A review of candidate processes with recommendations",
+                "A working automation integrated with your tools",
+                "Rules for what the automation may and may not do",
+                "Documentation for your team",
+                "Testing with realistic examples before launch",
+                "A handover session"
+            ],
+            "processSteps": [
+                {
+                    "title": "Map the process",
+                    "text": "Understand how the work is done today, where time is lost and what could go wrong."
+                },
+                {
+                    "title": "Design the automation",
+                    "text": "Decide what is automated, where a person reviews, and what data is involved."
+                },
+                {
+                    "title": "Build and test",
+                    "text": "Build the automation and test it with realistic examples, including unusual cases."
+                },
+                {
+                    "title": "Hand over",
+                    "text": "Document how it works, train your team and agree how it will be monitored."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Do we need to replace our existing tools?",
+                    "answer": "Not usually. We integrate with the tools you already use where they offer the access needed."
+                },
+                {
+                    "question": "How is our data handled?",
+                    "answer": "What data the automation can see, where it runs and which AI providers are involved are decided with you during design and written down."
+                }
+            ]
+        },
+        {
+            "slug": "ai-agent-development",
+            "overview": [
+                "An AI agent can carry out multi-step tasks on its own, using tools and your company data: looking up records, drafting messages, filing tickets or triggering actions in other systems. We design and build agents with clear boundaries on what they can see and do.",
+                "Because agents act on information they read, they bring new risks such as prompt injection and excessive permissions. We design for these from the start, define which actions need human approval, and test the agent against realistic misuse before it goes live."
+            ],
+            "audience": [
+                {
+                    "title": "Teams with a clear repeatable task",
+                    "text": "Organizations that want software to handle a multi-step task using their own data and tools."
+                },
+                {
+                    "title": "Product teams adding assistants",
+                    "text": "Companies that want an agent inside their product that can take actions for users."
+                },
+                {
+                    "title": "Security-conscious organizations",
+                    "text": "Teams that want agents with defined permissions, approvals and records of what they did."
+                }
+            ],
+            "deliverables": [
+                "An agent design covering tasks, tools and permissions",
+                "A working agent connected to your systems",
+                "A list of actions that need human approval",
+                "Test cases covering normal use and misuse",
+                "Logging of the agent's actions",
+                "Documentation and a handover session"
+            ],
+            "processSteps": [
+                {
+                    "title": "Define the task",
+                    "text": "Agree what the agent should achieve, which tools and data it needs and what success looks like."
+                },
+                {
+                    "title": "Set boundaries",
+                    "text": "Decide permissions, approval steps and what the agent must never do."
+                },
+                {
+                    "title": "Build and test",
+                    "text": "Build the agent and test it with realistic examples, including attempts to misuse it."
+                },
+                {
+                    "title": "Launch and monitor",
+                    "text": "Release with logging in place, then review how the agent behaves in real use."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Can an agent act without human approval?",
+                    "answer": "That is a design choice. We recommend human approval for actions that are hard to undo, and we define what the agent may do on its own and what needs sign-off."
+                },
+                {
+                    "question": "Can an agent be tested for security?",
+                    "answer": "Yes. Agents that use tools and company data bring risks such as prompt injection and excessive permissions, and we test for them as part of the build."
+                }
+            ]
+        },
+        {
+            "slug": "generative-ai-services",
+            "overview": [
+                "We add text, image and document generation to your products and workflows, such as drafting content, summarizing documents, answering questions from your own material or producing images and reports. We start from the task you need done and choose the approach that fits it.",
+                "Generated output can be wrong or unsuitable, so we build in checks, review steps and clear limits, and test with realistic examples before release. We also look at what data is sent to the AI provider and how to keep it appropriate."
+            ],
+            "audience": [
+                {
+                    "title": "Product teams adding AI features",
+                    "text": "Companies that want generation features inside their product."
+                },
+                {
+                    "title": "Teams drowning in documents",
+                    "text": "Organizations that want help summarizing, drafting or searching large amounts of text."
+                },
+                {
+                    "title": "Businesses worried about quality and data",
+                    "text": "Teams that want generative AI with safeguards for accuracy and sensitive information."
+                }
+            ],
+            "deliverables": [
+                "A recommended approach for your use case",
+                "A working generation feature or workflow",
+                "Guidelines for prompts and content quality",
+                "Tests with realistic examples, including difficult ones",
+                "Safeguards for unsafe or incorrect output",
+                "Documentation and a handover session"
+            ],
+            "processSteps": [
+                {
+                    "title": "Define the use case",
+                    "text": "Agree the task, the audience, the quality bar and the data involved."
+                },
+                {
+                    "title": "Design the approach",
+                    "text": "Choose how output is generated, checked and reviewed."
+                },
+                {
+                    "title": "Build and evaluate",
+                    "text": "Build the feature and evaluate output with realistic examples."
+                },
+                {
+                    "title": "Release and review",
+                    "text": "Launch with safeguards in place and review results with you."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "How do you handle incorrect output?",
+                    "answer": "Generated output can be wrong, so we design checks and review steps into the workflow and test the feature with realistic examples before it goes live."
+                },
+                {
+                    "question": "Will our data be used to train models?",
+                    "answer": "That depends on the AI provider and the plan chosen. We review the provider terms with you and choose options that match your data requirements."
+                }
+            ]
+        },
+        {
+            "slug": "voice-ai-services",
+            "overview": [
+                "We build voice assistants and call automation using speech recognition and speech synthesis. Examples include answering common questions, taking messages, booking appointments and routing callers to the right person.",
+                "A good voice experience depends on careful conversation design and on knowing when to hand over to a person. We design both, test with realistic calls, and discuss recording, consent and retention before anything is built."
+            ],
+            "audience": [
+                {
+                    "title": "Businesses with high call volume",
+                    "text": "Organizations that want routine calls handled automatically so staff can focus on complex ones."
+                },
+                {
+                    "title": "Service and booking teams",
+                    "text": "Teams that take bookings, questions or messages by phone."
+                },
+                {
+                    "title": "Product teams adding voice",
+                    "text": "Companies that want a voice interface inside an app or device."
+                }
+            ],
+            "deliverables": [
+                "A conversation design covering common requests",
+                "A working voice assistant connected to your systems",
+                "A clear handoff to a person when needed",
+                "Tests with realistic calls",
+                "Guidance on recording, consent and retention",
+                "Documentation and a handover session"
+            ],
+            "processSteps": [
+                {
+                    "title": "Understand the calls",
+                    "text": "Review the calls you receive and decide what the assistant should handle."
+                },
+                {
+                    "title": "Design the conversation",
+                    "text": "Write the flows, wording and handoff rules."
+                },
+                {
+                    "title": "Build and test",
+                    "text": "Build the assistant and test it with realistic calls and accents."
+                },
+                {
+                    "title": "Launch and tune",
+                    "text": "Release it, review real calls with you and improve the flows."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Can the assistant hand a call to a person?",
+                    "answer": "Yes. We design a clear handoff to a person for requests the assistant cannot handle."
+                },
+                {
+                    "question": "Are calls recorded?",
+                    "answer": "Whether calls are recorded or transcribed is a design decision. We discuss consent, retention and legal requirements with you before building."
+                }
+            ]
+        },
+        {
+            "slug": "ai-powered-web-applications",
+            "overview": [
+                "We build web applications with AI features designed in from the start, not added on afterwards. That includes the application itself, the AI features and the security measures around them, so that the pieces fit together.",
+                "We work with you to decide where AI adds real value, build the application and test it, including for risks specific to AI such as prompt injection and data exposure. You receive a working product and the documentation your team needs to run it."
+            ],
+            "audience": [
+                {
+                    "title": "Startups building an AI product",
+                    "text": "Teams that want an AI-powered product built with security considered from the first design decision."
+                },
+                {
+                    "title": "Businesses modernizing internal tools",
+                    "text": "Organizations that want internal applications with AI assistance."
+                },
+                {
+                    "title": "Teams adding AI to an existing app",
+                    "text": "Companies with a web application that need AI features added carefully."
+                }
+            ],
+            "deliverables": [
+                "A working web application with the agreed AI features",
+                "A design overview covering architecture and security",
+                "Tests for application and AI-specific risks",
+                "Deployment support for your environment",
+                "Documentation for your team",
+                "A handover session"
+            ],
+            "processSteps": [
+                {
+                    "title": "Shape the product",
+                    "text": "Agree what the application should do and where AI adds value."
+                },
+                {
+                    "title": "Design with security",
+                    "text": "Decide architecture, data flows and protections, including for AI-specific risks."
+                },
+                {
+                    "title": "Build and test",
+                    "text": "Build the application and test the features, including misuse scenarios."
+                },
+                {
+                    "title": "Launch and hand over",
+                    "text": "Deploy, document and hand over, with support during the first release."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Do you build the whole application or only the AI part?",
+                    "answer": "Either. We can build the full application or add AI features to one you already have."
+                },
+                {
+                    "question": "How do you keep AI features secure?",
+                    "answer": "We consider risks such as prompt injection, data exposure and excessive permissions from the first design decision, and test for them before release."
+                }
+            ]
+        },
+        {
+            "slug": "ai-development-tools",
+            "overview": [
+                "AI assistants can help development teams move faster, but they also introduce new questions about code privacy, leaked secrets and the quality of generated code. We help you choose, configure and use AI development tools so that your team gets the benefit with fewer risks.",
+                "Depending on your needs this can cover assistant setup, internal tooling, evaluation of AI output and guidelines for how and where the tools should be used."
+            ],
+            "audience": [
+                {
+                    "title": "Teams adopting AI coding assistants",
+                    "text": "Engineering teams that want to roll out AI tools in a consistent, safe way."
+                },
+                {
+                    "title": "Engineering leads",
+                    "text": "Leaders who want guidelines on where AI-generated code is appropriate and how it should be reviewed."
+                },
+                {
+                    "title": "Security-conscious teams",
+                    "text": "Organizations that need to keep secrets and sensitive code out of AI tools."
+                }
+            ],
+            "deliverables": [
+                "A review of your current workflow and tool use",
+                "A recommended setup for your stack",
+                "Configuration and usage guidelines",
+                "Guardrails for secrets and sensitive code",
+                "A walkthrough session for your team"
+            ],
+            "processSteps": [
+                {
+                    "title": "Review how you work",
+                    "text": "Understand your stack, your workflow and your concerns about code and data."
+                },
+                {
+                    "title": "Recommend a setup",
+                    "text": "Choose tools and configuration that fit your needs and data requirements."
+                },
+                {
+                    "title": "Put guardrails in place",
+                    "text": "Configure the tools and agree guidelines for secrets, review and use."
+                },
+                {
+                    "title": "Train the team",
+                    "text": "Walk your team through the setup and the guidelines."
+                }
+            ],
+            "faqs": [
+                {
+                    "question": "Which AI tools do you work with?",
+                    "answer": "We are not tied to a single vendor. We recommend tools after looking at your stack, your data requirements and your budget."
+                },
+                {
+                    "question": "Can this be used with private code?",
+                    "answer": "Yes, with the right setup. We review where code is sent, what the provider retains and how to keep secrets out of prompts."
+                }
+            ]
+        }
+    ]
+}

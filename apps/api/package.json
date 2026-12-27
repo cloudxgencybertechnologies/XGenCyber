@@ -1,0 +1,42 @@
+{
+  "name": "api",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=.env --conditions=source src/server.ts",
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "admin:create": "tsx --env-file-if-exists=.env --conditions=source src/scripts/createAdmin.ts",
+    "admin:reissue-enrollment": "tsx --env-file-if-exists=.env --conditions=source src/scripts/reissueEnrollment.ts",
+    "admin:unlock": "tsx --env-file-if-exists=.env --conditions=source src/scripts/adminUnlock.ts",
+    "db:seed": "tsx --env-file-if-exists=.env --conditions=source src/scripts/seed.ts",
+    "db:import-content": "tsx --env-file-if-exists=.env --conditions=source src/scripts/importContent.ts",
+    "db:indexes": "tsx --env-file-if-exists=.env --conditions=source src/scripts/createIndexes.ts"
+  },
+  "dependencies": {
+    "@site/shared": "workspace:*",
+    "argon2": "0.45.1",
+    "busboy": "^1.6.0",
+    "cookie-parser": "1.4.7",
+    "cors": "2.8.6",
+    "express": "5.2.1",
+    "express-rate-limit": "8.7.0",
+    "helmet": "8.3.0",
+    "mongoose": "9.11.4",
+    "otplib": "13.5.0",
+    "pino": "10.4.0",
+    "pino-http": "11.0.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/busboy": "^1.5.5",
+    "@types/cookie-parser": "1.4.10",
+    "@types/cors": "2.8.19",
+    "@types/express": "5.0.6",
+    "@types/supertest": "7.2.1",
+    "pino-pretty": "13.2.0",
+    "supertest": "7.3.1"
+  }
+}

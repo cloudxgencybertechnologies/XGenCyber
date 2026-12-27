@@ -1,0 +1,40 @@
+{
+  "name": "services-project-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.6.0",
+  "engines": {
+    "node": "24",
+    "pnpm": "12"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel -r --filter \"./apps/*\" dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck && tsc -p tsconfig.e2e.json --noEmit",
+    "lint": "eslint .",
+    "test": "pnpm -r --workspace-concurrency=1 test",
+    "audit": "pnpm audit --prod",
+    "admin:create": "pnpm --filter api admin:create",
+    "admin:reissue-enrollment": "pnpm --filter api admin:reissue-enrollment",
+    "admin:unlock": "pnpm --filter api admin:unlock",
+    "db:seed": "pnpm --filter api db:seed",
+    "db:import-content": "pnpm --filter api db:import-content",
+    "db:indexes": "pnpm --filter api db:indexes",
+    "test:smoke": "tsx --conditions=source scripts/smokeTest.ts",
+    "test:admin-smoke": "tsx --conditions=source scripts/adminSmoke.ts",
+    "test:e2e": "playwright test",
+    "test:e2e:ui": "playwright test --ui"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "26.6.4",
+    "eslint": "10.12.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-jsx-a11y": "6.10.2",
+    "prettier": "3.9.9",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.71.0",
+    "vitest": "5.0.3"
+  }
+}

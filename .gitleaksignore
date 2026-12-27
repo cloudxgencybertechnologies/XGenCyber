@@ -1,0 +1,8 @@
+# Gitleaks ignore list for benign test fixtures and documentation example placeholders
+# CRITICAL SECURITY RULE:
+# Test fixture values and .env.example placeholders are strictly for local test execution
+# and template documentation. These values must NEVER be reused in real environments.
+0e1e5a4e0ed214f90e757722544547b9197c5fc3:apps/api/src/tests/createAdmin.test.ts:generic-api-key:141
+e558ce24ca56d5f36082e1e232864f7960de11cf:apps/api/src/tests/testEnv.ts:generic-api-key:14
+e558ce24ca56d5f36082e1e232864f7960de11cf:apps/api/.env.example:generic-api-key:16
+93d3c2e5b7e24f151f86b576bb4924d75670ea11:apps/web/.env.example:generic-api-key:6

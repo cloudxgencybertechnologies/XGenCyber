@@ -1,0 +1,59 @@
+@import "@fontsource/inter/latin-400.css";
+@import "@fontsource/inter/latin-500.css";
+@import "@fontsource/inter/latin-600.css";
+@import "@fontsource/inter/latin-700.css";
+@import "@fontsource/jetbrains-mono/latin-400.css";
+@import "@fontsource/jetbrains-mono/latin-500.css";
+@import "tailwindcss";
+
+@theme {
+  /* Surfaces & Backgrounds */
+  --color-cream: #F6F3EC;
+  --color-white: #FFFFFF;
+  --color-ink: #0F1A2E;
+  --color-navy: #12284C;
+  --color-blue: #2B4FD9;
+  --color-blue-hover: #203FB8;
+  --color-soft-blue: #E3EAF8;
+  --color-slate: #5A6473;
+  --color-lime: #C8F560;
+  --color-lime-text: #12284C;
+  --color-border: #E4E0D6;
+
+  /* Status and Badges */
+  --color-danger-bg: #FEE2E2;
+  --color-danger-text: #991B1B;
+  --color-warn-bg: #FEF3C7;
+  --color-warn-text: #92400E;
+  --color-info-bg: #E3EAF8;
+  --color-info-text: #1E3A8A;
+  --color-success-bg: #DCFCE7;
+  --color-success-text: #166534;
+
+  /* Radii */
+  --radius-btn: 8px;
+  --radius-card: 14px;
+  --radius-badge: 4px;
+
+  /* Typography */
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+/* Accessibility: focus ring and reduced motion */
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

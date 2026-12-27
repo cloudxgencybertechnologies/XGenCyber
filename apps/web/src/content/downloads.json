@@ -1,0 +1,85 @@
+{
+  "_readme": "Each entry appears on the public Downloads page ONLY when its file exists in apps/web/public/files/downloads/ and is not empty. Put the real file there with exactly the name in the \"file\" field. Do not add download counts or sizes: sizes are read from the real file. Remove an entry or its file to hide it.",
+  "items": [
+    {
+      "slug": "owasp-top-10-cheat-sheet",
+      "title": "OWASP Top 10 Cheat Sheet",
+      "description": "Quick reference for OWASP Top 10 vulnerabilities and mitigations.",
+      "category": "cheat-sheet",
+      "icon": "shield",
+      "file": "owasp-top-10-cheat-sheet.pdf"
+    },
+    {
+      "slug": "burp-suite-quick-guide",
+      "title": "Burp Suite Quick Guide",
+      "description": "Essential Burp Suite shortcuts and configurations for penetration testers.",
+      "category": "guide",
+      "icon": "code",
+      "file": "burp-suite-quick-guide.pdf"
+    },
+    {
+      "slug": "nmap-command-reference",
+      "title": "Nmap Command Reference",
+      "description": "Complete Nmap scanning techniques and command reference.",
+      "category": "cheat-sheet",
+      "icon": "terminal",
+      "file": "nmap-command-reference.pdf"
+    },
+    {
+      "slug": "linux-privilege-escalation-checklist",
+      "title": "Linux Privilege Escalation Checklist",
+      "description": "Defensive checklist for reviewing and hardening Linux systems against privilege escalation.",
+      "category": "checklist",
+      "icon": "terminal",
+      "file": "linux-privilege-escalation-checklist.pdf"
+    },
+    {
+      "slug": "web-application-pentesting-methodology",
+      "title": "Web Application Pentesting Methodology",
+      "description": "Complete methodology document for web application security testing.",
+      "category": "guide",
+      "icon": "document",
+      "file": "web-application-pentesting-methodology.pdf"
+    },
+    {
+      "slug": "sql-injection-payloads-wordlist",
+      "title": "SQL Injection Payloads Wordlist",
+      "description": "Comprehensive SQL injection payloads for testing and research.",
+      "category": "wordlist",
+      "icon": "database",
+      "file": "sql-injection-payloads-wordlist.txt"
+    },
+    {
+      "slug": "xss-payloads-collection",
+      "title": "XSS Payloads Collection",
+      "description": "Cross-site scripting payloads for various contexts and filters.",
+      "category": "wordlist",
+      "icon": "code",
+      "file": "xss-payloads-collection.txt"
+    },
+    {
+      "slug": "network-pentesting-lab-setup-guide",
+      "title": "Network Pentesting Lab Setup Guide",
+      "description": "Step-by-step guide to setting up a network penetration testing lab.",
+      "category": "guide",
+      "icon": "shield",
+      "file": "network-pentesting-lab-setup-guide.pdf"
+    },
+    {
+      "slug": "custom-python-security-scripts",
+      "title": "Custom Python Security Scripts",
+      "description": "Collection of Python scripts for security testing automation.",
+      "category": "script",
+      "icon": "code",
+      "file": "custom-python-security-scripts.zip"
+    },
+    {
+      "slug": "incident-response-template",
+      "title": "Incident Response Template",
+      "description": "Fill-in template for recording and reviewing a security incident.",
+      "category": "template",
+      "icon": "document",
+      "file": "incident-response-template.docx"
+    }
+  ]
+}

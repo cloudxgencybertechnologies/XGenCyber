@@ -1,0 +1,165 @@
+{
+  "_readme": "Edit status or draft descriptions. Published products have status 'in-development', 'beta', or 'available'. Items 1-15 carry confirmed categories and draft descriptions for owner review.",
+  "products": [
+    {
+      "slug": "threat-intelligence-platform",
+      "name": "Threat Intelligence Platform",
+      "category": "Threat Intelligence",
+      "description": "A platform for gathering and analyzing threat intelligence to help organizations understand emerging cyber risks.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "radar",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "soc-automation-suite",
+      "name": "SOC Automation Suite",
+      "category": "Security Operations",
+      "description": "Helps security operations teams automate repetitive security workflows, alert handling, and incident processes.",
+      "status": "in-development",
+      "cta": "demo",
+      "icon": "workflow",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "ai-malware-detector",
+      "name": "AI Malware Detector",
+      "category": "AI Security",
+      "description": "Uses AI-assisted analysis to identify suspicious files, malware patterns, and potentially malicious activity.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "scan",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "ai-phishing-detection-system",
+      "name": "AI Phishing Detection System",
+      "category": "AI Security",
+      "description": "Helps identify phishing emails, suspicious links, and deceptive communication.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "mail",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "dark-web-monitoring-platform",
+      "name": "Dark Web Monitoring Platform",
+      "category": "Threat Intelligence",
+      "description": "Monitors dark web sources for exposed credentials, leaked information, and potential organizational threats.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "eye",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "threat-hunting-dashboard",
+      "name": "Threat Hunting Dashboard",
+      "category": "Security Operations",
+      "description": "Provides a centralized view for investigating suspicious activity and identifying potential threats.",
+      "status": "in-development",
+      "cta": "demo",
+      "icon": "dashboard",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "incident-response-platform",
+      "name": "Incident Response Platform",
+      "category": "Incident Response",
+      "description": "Supports security teams in managing, investigating, and responding to security incidents.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "siren",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "digital-forensics-toolkit",
+      "name": "Digital Forensics Toolkit",
+      "category": "Digital Forensics",
+      "description": "Provides tools for collecting, examining, and analyzing digital evidence during investigations.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "forensics",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "endpoint-monitoring-system",
+      "name": "Endpoint Monitoring System",
+      "category": "Endpoint Security",
+      "description": "Helps monitor endpoint activity and identify potentially suspicious behavior across devices.",
+      "status": "in-development",
+      "cta": "demo",
+      "icon": "monitor",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "password-audit-tool",
+      "name": "Password Audit Tool",
+      "category": "Security Tools",
+      "description": "Helps evaluate password security and identify weak or exposed credentials.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "key",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "secure-file-encryption",
+      "name": "Secure File Encryption",
+      "category": "Data Security",
+      "description": "Helps protect sensitive files through encryption and secure data handling.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "file-lock",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "ai-chat-security-assistant",
+      "name": "AI Chat Security Assistant",
+      "category": "AI Security",
+      "description": "An AI-powered assistant for helping users understand security questions and cybersecurity risks.",
+      "status": "in-development",
+      "cta": "demo",
+      "icon": "chat",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "cyber-risk-assessment-platform",
+      "name": "Cyber Risk Assessment Platform",
+      "category": "Risk Management",
+      "description": "Helps organizations assess cybersecurity risks and understand their security posture.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "gauge",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "vulnerability-scanner",
+      "name": "Vulnerability Scanner",
+      "category": "Vulnerability Management",
+      "description": "Helps identify security weaknesses in applications, systems, and infrastructure.",
+      "status": "in-development",
+      "cta": "demo",
+      "icon": "bug",
+      "isDraftDescription": true
+    },
+    {
+      "slug": "cloud-security-analyzer",
+      "name": "Cloud Security Analyzer",
+      "category": "Cloud Security",
+      "description": "Helps analyze cloud environments for potential misconfigurations and security risks.",
+      "status": "in-development",
+      "cta": "contact",
+      "icon": "cloud",
+      "isDraftDescription": true
+    },
+    { "slug": "log-analysis-platform", "name": "Log Analysis Platform", "description": "Helps organize and analyze system and security logs.", "status": null, "cta": "demo", "icon": "logs" },
+    { "slug": "email-security-scanner", "name": "Email Security Scanner", "description": "Designed to help assess emails for suspicious content.", "status": null, "cta": "contact", "icon": "mail-search" },
+    { "slug": "url-reputation-checker", "name": "URL Reputation Checker", "description": "Intended to help users assess whether a URL is suspicious.", "status": null, "cta": "contact", "icon": "link" },
+    { "slug": "malware-sandbox", "name": "Malware Sandbox", "description": "Designed to support controlled analysis of suspicious files.", "status": null, "cta": "demo", "icon": "sandbox" },
+    { "slug": "ai-soc-copilot", "name": "AI SOC Copilot", "description": "An AI-assisted security operations concept.", "status": null, "cta": "demo", "icon": "bot" },
+    { "slug": "siem-integration-tool", "name": "SIEM Integration Tool", "description": "Supports integration of security-event data.", "status": null, "cta": "contact", "icon": "integration" },
+    { "slug": "web-vulnerability-scanner", "name": "Web Vulnerability Scanner", "description": "Designed to assess authorized websites for vulnerabilities.", "status": null, "cta": "demo", "icon": "globe" },
+    { "slug": "ai-security-research-platform", "name": "AI Security Research Platform", "description": "Helps security professionals organize research.", "status": null, "cta": "contact", "icon": "research" },
+    { "slug": "cyber-awareness-platform", "name": "Cyber Awareness Platform", "description": "Designed to support cybersecurity awareness.", "status": null, "cta": "contact", "icon": "learning" },
+    { "slug": "attack-surface-management-tool", "name": "Attack Surface Management Tool", "description": "Helps organizations identify externally exposed assets.", "status": null, "cta": "demo", "icon": "network" }
+  ]
+}

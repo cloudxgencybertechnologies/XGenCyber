@@ -1,0 +1,26 @@
+{
+  "eyebrow": "OUR PILLARS",
+  "headingRegular": "What Defines",
+  "headingItalic": "Us",
+  "paragraph": "We're more than a tech company — we're a strategic partner in building secure, intelligent, and scalable digital solutions.",
+  "items": [
+    {
+      "id": "protect",
+      "word": "Protect",
+      "line": "Stay ahead of threats with proactive security solutions.",
+      "icon": "shield-check"
+    },
+    {
+      "id": "detect",
+      "word": "Detect",
+      "line": "Identify risks early with intelligent monitoring.",
+      "icon": "activity"
+    },
+    {
+      "id": "respond",
+      "word": "Respond",
+      "line": "Act fast with expert support and response.",
+      "icon": "zap"
+    }
+  ]
+}

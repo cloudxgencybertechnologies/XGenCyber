@@ -1,0 +1,113 @@
+{
+    "settings": {
+        "home.hero": {
+            "label": "Cybersecurity + AI",
+            "headlineParts": {
+                "regular": "We build AI, and we keep it",
+                "italicAccent": "secure."
+            },
+            "subtext": "We test applications, cloud environments and AI systems for security weaknesses, and we build AI features with security designed in from the start.",
+            "primaryCta": {
+                "label": "Explore Services",
+                "href": "/services"
+            },
+            "secondaryCta": {
+                "label": "Talk to Us",
+                "href": "/contact"
+            },
+            "note": "Scoped engagements. Plain-language reports."
+        },
+        "home.trustItems": [
+            "Reports in plain language",
+            "Clear scope before work starts",
+            "Findings you can reproduce",
+            "Retesting after fixes"
+        ],
+        "company.story": {
+            "paragraphs": [
+                "We are a small engineering team working where security and software development meet. We help organizations find weaknesses in their applications, cloud environments and AI systems, and we build AI features with security considered from the first design decision.",
+                "Our approach is practical. Every engagement starts with a clear scope, and every finding is written up so that an engineer can reproduce it and a decision-maker can understand its impact. We would rather deliver a focused report that gets acted on than a long one that does not.",
+                "We work with the people who build and run your systems, and we are open about what we tested and what we did not. If something is outside the agreed scope or beyond what we can assess well, we say so."
+            ],
+            "facts": [
+                {
+                    "label": "Focus",
+                    "value": "Security and AI"
+                },
+                {
+                    "label": "Approach",
+                    "value": "Scoped before work starts"
+                }
+            ]
+        }
+    },
+    "faqs": [
+        {
+            "scope": "home",
+            "order": 1,
+            "question": "What is the difference between a vulnerability assessment and a penetration test?",
+            "answer": "A vulnerability assessment identifies potential weaknesses, usually through scanning and review, and ranks them by risk. A penetration test goes further: a tester actively tries to exploit weaknesses to show what an attacker could really reach and what the impact would be. Many organizations use an assessment for broad coverage and a penetration test for the systems that matter most."
+        },
+        {
+            "scope": "home",
+            "order": 2,
+            "question": "How long does a penetration test take?",
+            "answer": "It depends on the scope: the number of applications, endpoints, user roles and integrations involved. We confirm an estimated duration and schedule during scoping, before any testing starts."
+        },
+        {
+            "scope": "home",
+            "order": 3,
+            "question": "Do you work with early-stage startups or only enterprise clients?",
+            "answer": "Engagements are scoped to your system and your goals, not to your company size. Tell us what you are building or running and we will propose a scope that fits."
+        },
+        {
+            "scope": "home",
+            "order": 4,
+            "question": "Who owns the custom code and AI systems built during an engagement?",
+            "answer": "Ownership of deliverables, custom code and AI systems built for you is set out in the engagement agreement. We confirm those terms in writing before work begins."
+        },
+        {
+            "scope": "home",
+            "order": 5,
+            "question": "How is confidential data and test access protected during engagements?",
+            "answer": "Test access, credentials and findings are treated as confidential. How access is granted, where results are stored and when test data is removed are agreed during scoping and written down before testing starts."
+        },
+        {
+            "scope": "company",
+            "order": 1,
+            "question": "What does your team work on?",
+            "answer": "Security testing of web and mobile applications and cloud environments, security reviews of AI systems, and the engineering of AI features and automation. You can see the full list on the Services page."
+        },
+        {
+            "scope": "company",
+            "order": 2,
+            "question": "How do we start working together?",
+            "answer": "Send us a short description of what you need through the contact page. We reply to discuss your goals, agree a scope and confirm the approach before any work begins."
+        },
+        {
+            "scope": "company",
+            "order": 3,
+            "question": "Do you only test, or can you also help fix issues?",
+            "answer": "Both. We assess applications, cloud environments and AI systems, and we validate your fixes once they are made. We also design and build AI features and automation, with security considered from the start."
+        },
+        {
+            "scope": "contact",
+            "order": 1,
+            "question": "What should I include in my first message?",
+            "answer": "A short description of the system or goal, the service you are interested in, and any deadline you are working to. You do not need technical detail yet. We will ask for what we need during scoping."
+        },
+        {
+            "scope": "contact",
+            "order": 2,
+            "question": "What happens after I submit the form?",
+            "answer": "Your message is sent to our team and we reply by email. The first reply usually confirms what you are looking for and proposes a short call or the questions we need answered to define the scope."
+        },
+        {
+            "scope": "contact",
+            "order": 3,
+            "question": "Can I ask about something that is not on the services list?",
+            "answer": "Yes. Tell us what you need. If it is outside what we do, we will say so rather than guess."
+        }
+    ],
+    "services": []
+}

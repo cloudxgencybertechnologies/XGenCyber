@@ -1,0 +1,11 @@
+# Gitleaks configuration extending default ruleset.
+#
+# CRITICAL SECURITY RULE:
+# Test fixture values and .env.example placeholders are strictly for local test execution
+# and template documentation. These placeholder values must NEVER be reused in real, staging,
+# or production environments under any circumstances.
+#
+# Individual benign findings are ignored by fingerprint in .gitleaksignore per Gitleaks v8 specification.
+
+[extend]
+useDefault = true
